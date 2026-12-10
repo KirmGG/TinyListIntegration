@@ -1,0 +1,28 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "kirmgg.tinylistintegration",
+	"name": "Tiny List Integration",
+	"version": "v1.0.0",
+	"developer": "KirmGG",
+	"description": "The TinyGDPS demonlist in GD: default, challenge and impossible lists",
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	},
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"links": {
+		"source": "https://github.com/KirmGG/TinyListIntegration"
+	},
+	"tags": [
+		"online",
+		"interface"
+	]
+}
